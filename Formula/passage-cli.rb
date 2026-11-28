@@ -5,23 +5,23 @@ class PassageCli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mrgluek/passage/releases/download/v0.9.9/passage-cli-0.9.9-darwin-arm64.tar.gz"
-      sha256 "5c9747bd1a62ffe40b4c40ff7f572d682990209bc2f4d18f5a27b11268c78bf7"
+      url "https://github.com/mrgluek/passage/releases/download/v0.9.10/passage-cli-0.9.10-darwin-arm64.tar.gz"
+      sha256 "6d83193de34b397b2f5eaff70eb1458c2307a9a71f72b1b73d4656997c6630f6"
     end
     on_intel do
-      url "https://github.com/mrgluek/passage/releases/download/v0.9.9/passage-cli-0.9.9-darwin-amd64.tar.gz"
-      sha256 "848856608ebb5ba00ab840e0e0a55dd1911eea564ec0d02074bda58d828ab2b5"
+      url "https://github.com/mrgluek/passage/releases/download/v0.9.10/passage-cli-0.9.10-darwin-amd64.tar.gz"
+      sha256 "1ee7af464fef3657e75ccb32ec493b90b717c02baba7b46960fa4207574bf90f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mrgluek/passage/releases/download/v0.9.9/passage-cli-0.9.9-linux-arm64.tar.gz"
-      sha256 "97a9fc98aa7d4e0229ec3c99f2f63dc6ad31b5f37ef71f0bbf05e487007e1b6c"
+      url "https://github.com/mrgluek/passage/releases/download/v0.9.10/passage-cli-0.9.10-linux-arm64.tar.gz"
+      sha256 "41610bf425b7686242578fccd54f8f889be880464ff1ee10940258db92707359"
     end
     on_intel do
-      url "https://github.com/mrgluek/passage/releases/download/v0.9.9/passage-cli-0.9.9-linux-amd64.tar.gz"
-      sha256 "126dd4278d3f48acb0b4d5d93735e5bd24b108390f69b061ed665ba62317d684"
+      url "https://github.com/mrgluek/passage/releases/download/v0.9.10/passage-cli-0.9.10-linux-amd64.tar.gz"
+      sha256 "0067cd254389d174e430b989600f22e555459209fac72dde5fe1cd65694ac171"
     end
   end
 
