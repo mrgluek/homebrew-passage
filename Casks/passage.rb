@@ -1,9 +1,9 @@
 cask "passage" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.9.15"
-  sha256 arm:   "28bb0d2a737cb8e069c3f24f9f09cfa1ea4f47fe6b6ac98284b601eb497f6dcb",
-         intel: "4d8f79be9c1cc2ca9ae6e6ba7a71e4d1fd8be219c0b91574c63df07fd75a0620"
+  version "0.9.16"
+  sha256 arm:   "b54433e43fc6aae3a63b06233f0e1fb780f12b291160dbb01beb0bc0b593c306",
+         intel: "098bb82dfa9af8ddd6116097821a9fad060d1d81b00e3bcf7eb3ff41d4ee916f"
 
   url "https://github.com/mrgluek/passage/releases/download/v#{version}/passage-#{version}-darwin-#{arch}.zip"
   name "Passage"
